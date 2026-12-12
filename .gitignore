@@ -1,0 +1,15 @@
+# Data are NOT redistributed (Kaggle licence: research/education only, no public redistribution)
+*.csv
+*.npy
+*.xlsx
+*.parquet
+hasil_klaster_hoaks.csv
+outputs/
+data/
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env

@@ -1,0 +1,10 @@
+# Versions used in the final run (Google Colab, NVIDIA T4, Python 3.13.18)
+torch==2.14.1
+transformers==5.24.1
+sentence-transformers==5.7.0
+scikit-learn==1.6.1
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+wordcloud==1.9.6
+Sastrawi==1.0.1
